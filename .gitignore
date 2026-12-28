@@ -1,0 +1,9 @@
+*
+!/.gitignore
+!/index.html
+!/view.js
+!/motion.js
+!/README.md
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/feedback.md
